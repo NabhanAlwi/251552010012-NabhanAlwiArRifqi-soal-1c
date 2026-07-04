@@ -1,0 +1,19 @@
+version: '3.8'
+
+services:
+  web:
+    image: 2024si001-nabhanalwi-soal-1c:latest
+    container_name: soal-1c-web-1
+    build:
+      context: .
+      dockerfile: Dockerfile
+      args:
+        SITE_NAME: "Portofolio Nabhan"
+        TAGLINE: "Usaha tidak mengkhianati hasil"
+        LAUNCH_DATE: "4 Juli 2026"
+        OWNER_NAME: "Nabhan Alwi Ar-Rifqi"
+        CONTACT_EMAIL: "ar.rifqi2006@gmail.com"
+        RUNTIME_ENV: "production"
+    ports:
+      - "8202:80"
+    restart: always
